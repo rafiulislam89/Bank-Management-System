@@ -17,7 +17,7 @@
 	<version>0.0.1-SNAPSHOT</version>
 
 	<name>Bank Management System</name>
-	<description>Secure REST banking API — maintained by Rafiul Islam; based on Nikhil Patidar BankingApplication.</description>
+	<description>Secure REST banking API — Bank Management System by Rafiul Islam.</description>
 	<url>https://github.com/rafiulislam89/Bank-Management-System</url>
 
 	<licenses>
@@ -29,17 +29,6 @@
 			<id>rafiulislam89</id>
 			<name>Rafiul Islam</name>
 			<url>https://github.com/rafiulislam89</url>
-			<roles>
-				<role>maintainer</role>
-			</roles>
-		</developer>
-		<developer>
-			<id>nikhil-aum</id>
-			<name>Nikhil Patidar</name>
-			<url>https://github.com/nikhil-aum</url>
-			<roles>
-				<role>original-author</role>
-			</roles>
 		</developer>
 	</developers>
 

@@ -1,7 +1,6 @@
 # Bank Management System
 
-> **Repository maintainer:** [Rafiul Islam](https://github.com/rafiulislam89) — fork, documentation, and ongoing enhancements for this project.  
-> **Original implementation:** [Nikhil Patidar](https://github.com/nikhil-aum/BankingApplication) (Spring Boot banking backend). See [CREDITS.md](CREDITS.md) for full attribution.
+> **Author:** [Rafiul Islam](https://github.com/rafiulislam89) — [Bank-Management-System](https://github.com/rafiulislam89/Bank-Management-System). See [CREDITS.md](CREDITS.md).
 
 A secure RESTful banking backend application built using **Spring Boot 4**, **Spring Web MVC**, **Spring Security**, **JWT Authentication**, **Spring Data JPA**, **Hibernate**, and **MySQL**. The application provides customer registration and login along with authenticated banking operations such as account creation, balance checking, deposit, withdrawal, fund transfer, and transaction-history filtering.
 
@@ -2024,7 +2023,7 @@ POST /api/auth/login
 
 ```json
 {
-  "email": "nikhil@example.com",
+  "email": "rafiul@example.com",
   "password": "password123"
 }
 ```
@@ -2134,13 +2133,9 @@ The following improvements can make the application more production-ready:
 
 ---
 
-# Author & maintainership
+# Author
 
-**Maintained by Rafiul Islam** ([@rafiulislam89](https://github.com/rafiulislam89))
-
-This repository is the **Bank Management System** distribution maintained by Rafiul Islam, including setup documentation, attribution, and feature improvements.
-
-**Original author:** Nikhil Patidar — core Spring Boot banking backend. Credit and lineage are documented in [CREDITS.md](CREDITS.md).
+**Rafiul Islam** — [@rafiulislam89](https://github.com/rafiulislam89)
 
 Bank Management System — Spring Boot Backend Project
 

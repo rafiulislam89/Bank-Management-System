@@ -18,6 +18,8 @@ $env:DB_PASSWORD = "your_mysql_password"
 $env:JWT_SECRET = "your-long-secret-key-for-jwt-signing-min-32-chars"
 ```
 
+Optional **Eureka** (service registry at `http://localhost:8761/eureka`) is configured in `application.properties`. Start a Eureka server on port **8761** before the banking API if you use service discovery. Add `spring-cloud-starter-netflix-eureka-client` when your Spring Cloud release matches Spring Boot 4.
+
 ## 2. Database
 
 Optional manual step:
