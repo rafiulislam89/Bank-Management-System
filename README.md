@@ -1,6 +1,17 @@
 # Bank Management System
 
+> **Repository maintainer:** [Rafiul Islam](https://github.com/rafiulislam89) — fork, documentation, and ongoing enhancements for this project.  
+> **Original implementation:** [Nikhil Patidar](https://github.com/nikhil-aum/BankingApplication) (Spring Boot banking backend). See [CREDITS.md](CREDITS.md) for full attribution.
+
 A secure RESTful banking backend application built using **Spring Boot 4**, **Spring Web MVC**, **Spring Security**, **JWT Authentication**, **Spring Data JPA**, **Hibernate**, and **MySQL**. The application provides customer registration and login along with authenticated banking operations such as account creation, balance checking, deposit, withdrawal, fund transfer, and transaction-history filtering.
+
+## Before you run (quick checklist)
+
+1. Install **Java 21**, **Maven**, and **MySQL 8+**.
+2. Copy [`.env.example`](.env.example) values into your shell or IDE run configuration (see [RUN_LOCAL.md](RUN_LOCAL.md)).
+3. Create or allow auto-creation of database `banking_application`.
+4. From the project root: `mvn clean test` then `mvn spring-boot:run`.
+5. Open Swagger UI: `http://localhost:8080/swagger-ui/index.html`
 
 ---
 
@@ -1624,7 +1635,7 @@ spring.jpa.hibernate.ddl-auto=update
 ## 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/rafiulislam89/Bank-Management-System.git
 ```
 
 ## 2. Enter the Project Directory
@@ -1999,8 +2010,8 @@ POST /api/auth/register
 
 ```json
 {
-  "name": "Nikhil Patidar",
-  "email": "nikhil@example.com",
+  "name": "Rafiul Islam",
+  "email": "rafiul@example.com",
   "password": "password123"
 }
 ```
@@ -2123,9 +2134,13 @@ The following improvements can make the application more production-ready:
 
 ---
 
-# Author
+# Author & maintainership
 
-**Nikhil Patidar**
+**Maintained by Rafiul Islam** ([@rafiulislam89](https://github.com/rafiulislam89))
+
+This repository is the **Bank Management System** distribution maintained by Rafiul Islam, including setup documentation, attribution, and feature improvements.
+
+**Original author:** Nikhil Patidar — core Spring Boot banking backend. Credit and lineage are documented in [CREDITS.md](CREDITS.md).
 
 Bank Management System — Spring Boot Backend Project
 
