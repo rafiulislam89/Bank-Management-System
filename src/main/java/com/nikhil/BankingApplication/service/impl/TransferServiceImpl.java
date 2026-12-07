@@ -13,6 +13,7 @@ import com.nikhil.BankingApplication.service.TransferService;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.math.BigDecimal;
 
@@ -28,6 +29,7 @@ public class TransferServiceImpl implements TransferService {
 
 
     @Override
+    @Transactional
     public TransactionResultDTO transfer(MoneyTransferDTO request,String email) {
         logger.info("Transfer request: Sender={}, Recipient={}, Amount={}",
                 request.getSenderAccountNumber(), request.getRecipientAccountNumber(), request.getAmount());

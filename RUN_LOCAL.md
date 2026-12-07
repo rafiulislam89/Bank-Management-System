@@ -43,7 +43,7 @@ The JDBC URL uses `createDatabaseIfNotExist=true`, so MySQL can create the datab
 API base URL: `http://localhost:8080`
 
 - Swagger UI: `http://localhost:8080/swagger-ui/index.html`
-- Health (after enhancements): `GET http://localhost:8080/api/health`
+- Health check: `GET http://localhost:8080/api/health` (no auth required)
 
 ## 5. Typical API flow
 

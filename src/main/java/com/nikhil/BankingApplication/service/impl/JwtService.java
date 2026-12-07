@@ -15,7 +15,7 @@ public class JwtService {
     private static final Logger logger = LoggerFactory.getLogger(JwtService.class);
     private final String secret;
 
-    public JwtService(@Value("${JWT_SECRET}")String secret){
+    public JwtService(@Value("${jwt.secret}") String secret){
         this.secret = secret;
     }
 
@@ -28,7 +28,7 @@ public class JwtService {
                 .signWith(Keys.hmacShaKeyFor(secret.getBytes()), SignatureAlgorithm.HS256)
                 .compact();
 
-        logger.debug("Token generated successfully for email {}: {}", email, token);
+        logger.debug("Token generated successfully for email {}", email);
         return token;
     }
 
