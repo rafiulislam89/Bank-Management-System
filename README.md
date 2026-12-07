@@ -10,7 +10,7 @@ A secure RESTful banking backend application built using **Spring Boot 4**, **Sp
 1. Install **Java 21**, **Maven**, and **MySQL 8+**.
 2. Copy [`.env.example`](.env.example) values into your shell or IDE run configuration (see [RUN_LOCAL.md](RUN_LOCAL.md)).
 3. Create or allow auto-creation of database `banking_application`.
-4. From the project root: `mvn clean test` then `mvn spring-boot:run`.
+4. From the project root: `mvn clean test` then `mvn spring-boot:run` — or use Docker: see [DOCKER.md](DOCKER.md) (`docker compose up --build`).
 5. Open Swagger UI: `http://localhost:8080/swagger-ui/index.html`
 
 ---
